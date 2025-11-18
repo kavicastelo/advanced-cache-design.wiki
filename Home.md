@@ -13,11 +13,11 @@ This wiki covers:
 
 ## 📘 Contents
 
-- [[LRU Cache]]
-- [[LFU Cache]]
-- [[ARC Cache]]
-- [[Segmented LRU]]
-- [[Count-Min-Sketch]]
+- [[LRUCache]]
+- [[LFUCache]]
+- [[ARCCache]]
+- [[SegmentedLRU]]
+- [[CountMinSketch]]
 - [[TinyLFU]]
 - [[Architecture]]
 - [[Diagrams]]
